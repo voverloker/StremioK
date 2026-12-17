@@ -2343,7 +2343,7 @@ I18N.add("uk", {
     "{at} of {of}": "{at} з {of}",
     "{client} already has it": "{client} уже має це",
     "{codec}: pictures, not shown": "{codec}: зображення, не показуються",
-    "{count} so far": "поки {count}",
+    "{count} so far": "{count} (є ще)",
     "{drive} is FAT32, which can’t hold a file over 4 GB": "{drive} має файлову систему FAT32, яка не вміщує файли понад 4 ГБ",
     "{ep} airs {when}": "{ep} вийде {when}",
     "{folder} on {host}": "{folder} на {host}",

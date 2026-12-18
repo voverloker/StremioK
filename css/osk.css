@@ -1,21 +1,23 @@
-/* On-screen keyboard (js/osk.js): a panel of keys under Search's field. Sizes in the app's
-   1920×1080 page pixels; a key and its gap are 90px across (KEY_STEP in js/osk.js). */
-.osk { display: -webkit-flex; display: flex; width: 1310px; margin: -10px 0 0 0; padding: 16px 20px 6px 20px;
-       background: rgba(20, 26, 40, 0.94); border-radius: 18px; box-sizing: border-box; }
-.osk-main { width: 1080px; }
-.osk-side { width: 190px; margin-left: 20px; }
-.osk-row { height: 62px; margin-bottom: 10px; white-space: nowrap; }
-.osk-key { display: inline-block; vertical-align: top; width: 80px; height: 62px; line-height: 58px; margin-right: 10px;
-           text-align: center; font-size: 30px; border-radius: 12px; background: #1f2636; color: #e8eaf0;
+/* On-screen keyboard (js/osk.js): a compact panel of keys under Search's field, the results
+   in view below it. Sizes in the app's 1920×1080 page pixels (Appearance's zoom scales them
+   with the page); a key and its gap are 60px across (KEY_STEP in js/osk.js). Letters are drawn
+   without a box, as on YouTube's TV keyboard; only the function keys have one. */
+.osk { display: -webkit-flex; display: flex; width: 910px; margin: -12px 0 0 0; padding: 10px 14px 4px 14px;
+       background: rgba(20, 26, 40, 0.94); border-radius: 14px; box-sizing: border-box; }
+.osk-main { width: 720px; }
+.osk-side { width: 150px; margin-left: 12px; }
+.osk-row { height: 46px; margin-bottom: 6px; white-space: nowrap; }
+.osk-key { display: inline-block; vertical-align: top; width: 54px; height: 46px; line-height: 42px; margin-right: 6px;
+           text-align: center; font-size: 26px; border-radius: 10px; background: transparent; color: #e8eaf0;
            border: 2px solid transparent; box-sizing: border-box; overflow: hidden; }
-.osk-side .osk-key { width: 190px; margin-right: 0; }
-.osk-fn { background: #2b3350; color: #c7d2fe; font-size: 22px; text-transform: uppercase; letter-spacing: 1px; }
-.osk-erase { font-size: 32px; }
-.osk-wide { width: 620px; }
-.osk-wide.osk-fn { width: 350px; }
-.osk-space-bar { display: inline-block; width: 140px; height: 14px; vertical-align: middle;
+.osk-side .osk-key { width: 150px; margin-right: 0; }
+.osk-fn { background: #2b3350; color: #c7d2fe; font-size: 18px; text-transform: uppercase; letter-spacing: 1px; }
+.osk-erase { font-size: 26px; }
+.osk-wide { width: 414px; background: #232a3b; }
+.osk-wide.osk-fn { width: 234px; background: #2b3350; }
+.osk-space-bar { display: inline-block; width: 110px; height: 11px; vertical-align: middle;
                  border: 3px solid currentColor; border-top: 0; border-radius: 0 0 4px 4px; opacity: 0.8; }
 .osk-key.focusable.focused { background: #818cf8; color: #0e1117; border-color: #fff; }
 /* Search's page while it's open: the field marked as typed into, the results below the panel */
 #search-input.osk-open { border-color: #818cf8; }
-.search-wrap.osk-on .search-results, .search-wrap.osk-on .search-recent { top: 424px; }
+.search-wrap.osk-on .search-results, .search-wrap.osk-on .search-recent { top: 312px; }

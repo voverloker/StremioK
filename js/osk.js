@@ -9,7 +9,7 @@ var OSK = (function () {
     'use strict';
 
     var STORE_KEY = 'stremiok.osk.layout';
-    var KEY_STEP = 90;   // a key's width and the gap after it (css/osk.css), for a row's indent
+    var KEY_STEP = 60;   // a key's width and the gap after it (css/osk.css), for a row's indent
 
     // The open keyboard: { o (open's options), panel, text (OSKText), layout (a letter layout's
     // id), page (what's shown: layout, or 'sym'), rows (each row's keys), side (the right column) }
